@@ -1,0 +1,7 @@
+THÔNG BÁO QUYỀN SỬ DỤNG — XƯỞNG NÉT V11
+
+Tệp xuất này không tự cấp thêm một giấy phép mã nguồn mở hoặc quyền công bố, phân phối lại, thương mại hóa ngoài các quyền mà người sử dụng đã có. Không phải giấy phép MIT, Apache hoặc Creative Commons. Chủ sở hữu dự án có thể lựa chọn giấy phép phù hợp sau khi xác minh quyền của mình đối với từng thành phần.
+
+Một số bài học minh họa nhân vật anime có sẵn, là fan-art phục vụ việc học tập. Tên nhân vật, thương hiệu và các quyền liên quan có thể thuộc bên thứ ba. Các ảnh tham chiếu do người dùng cung cấp có thể có quyền sở hữu hoặc điều khoản riêng. Không có khẳng định rằng các tranh tạo sinh, ảnh gốc hoặc nhân vật đều được phép phát hành công khai/thương mại.
+
+Hãy kiểm tra quyền đối với mỗi tài sản trước khi công bố repo công khai. Nếu không chắc, thay thế hoặc giữ riêng tư. Tệp này không làm thay đổi bất kỳ quyền nào theo điều khoản của dịch vụ đã dùng để tạo ảnh và mã nguồn.

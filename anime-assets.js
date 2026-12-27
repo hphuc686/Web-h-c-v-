@@ -1,0 +1,1 @@
+const AnimeAssets=["anime-conan", "anime-ran", "anime-kid", "anime-ai", "anime-kogoro", "anime-heiji", "anime-tanjiro", "anime-nezuko", "anime-zenitsu", "anime-inosuke", "anime-giyu", "anime-shinobu", "anime-moon", "anime-mercury", "anime-mars", "anime-jupiter", "anime-venus", "anime-chibiusa"];

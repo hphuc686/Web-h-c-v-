@@ -1,0 +1,61 @@
+{
+  "app": "Xưởng Nét",
+  "version": 11,
+  "type": "standalone static website",
+  "completed_lessons": 8,
+  "illustration_panels": 96,
+  "micro_actions": 739,
+  "new_goal": 100,
+  "new_completed": 4,
+  "new_pending": 96,
+  "completed": [
+    {
+      "id": "full-anime-conan",
+      "title": "Conan Edogawa",
+      "panels": 12,
+      "micro_actions": 106
+    },
+    {
+      "id": "full-anime-kid",
+      "title": "Kaito Kid",
+      "panels": 12,
+      "micro_actions": 101
+    },
+    {
+      "id": "thuyen",
+      "title": "Ghe gỗ trên làn nước",
+      "panels": 12,
+      "micro_actions": 89
+    },
+    {
+      "id": "island-photo",
+      "title": "Đảo dừa và rạn san hô",
+      "panels": 12,
+      "micro_actions": 83
+    },
+    {
+      "id": "full-anime-tanjiro",
+      "title": "Tanjiro Kamado",
+      "panels": 12,
+      "micro_actions": 91
+    },
+    {
+      "id": "full-anime-ran",
+      "title": "Ran Mouri",
+      "panels": 12,
+      "micro_actions": 91
+    },
+    {
+      "id": "cay",
+      "title": "Cây đa cổ thụ",
+      "panels": 12,
+      "micro_actions": 88
+    },
+    {
+      "id": "meo",
+      "title": "Mèo vàng trong nắng",
+      "panels": 12,
+      "micro_actions": 90
+    }
+  ]
+}
